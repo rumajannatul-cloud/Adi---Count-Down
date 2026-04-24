@@ -1,0 +1,26 @@
+body {
+  background-color: darkseagreen;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+div {
+  height: 100px;
+  width: 280px;
+  background-color: lightseagreen;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+img {
+  height: 50px;
+}
+
+#stop {
+  display: none;
+}
